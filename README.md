@@ -1,6 +1,8 @@
 ![Banner](banner.gif)
 
-<h2 align="center">Rickelme Ribeiro</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/Rickelme%20Ribeiro-000000?style=for-the-badge" alt="Rickelme Ribeiro">
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML">
